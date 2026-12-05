@@ -2,14 +2,19 @@
   "source": "mumbai",
   "items": [
     {
+      "title": "Mumbai launches 340 km water taxi network with 44 routes across 27 locations; Devyan Service Starts",
+      "link": "https://www.thehindu.com/news/cities/mumbai/mumbai-launches-340-km-water-taxi-network-with-44-routes-across-27-locations-devyan-service-starts/article71781502.ece",
+      "date": "Sun, 06 Dec 2026 02:39:06 +0530"
+    },
+    {
+      "title": "FDA suspends licences of eateries linked to Karan Johar, actor Malaika Arora over food safety issues",
+      "link": "https://www.thehindu.com/news/cities/mumbai/fda-suspends-licences-of-five-eateries-including-two-mumbai-restaurants-linked-to-malaika-arora-karan-johar/article71780108.ece",
+      "date": "Sat, 05 Dec 2026 18:00:31 +0530"
+    },
+    {
       "title": "High Court asks Meta not to suspend World Hindu Foundation’s Insta handle till December 7",
       "link": "https://www.thehindu.com/news/national/maharashtra/high-court-asks-meta-not-to-suspend-world-hindu-foundations-insta-handle-till-december-7/article71780412.ece",
       "date": "Sat, 05 Dec 2026 15:26:58 +0530"
-    },
-    {
-      "title": "FDA suspends licences of five eateries, including two Mumbai restaurants linked to Malaika Arora, Karan Johar",
-      "link": "https://www.thehindu.com/news/cities/mumbai/fda-suspends-licences-of-five-eateries-including-two-mumbai-restaurants-linked-to-malaika-arora-karan-johar/article71780108.ece",
-      "date": "Sat, 05 Dec 2026 13:01:25 +0530"
     },
     {
       "title": "Mumbai Crime Branch busts fake Amul butter manufacturing racket; five arrested, 2,740 kg seized",
@@ -35,11 +40,6 @@
       "title": "Mumbai Police ban firecrackers on public roads, laser lights for 60 days",
       "link": "https://www.thehindu.com/news/cities/mumbai/mumbai-police-ban-firecrackers-on-public-roads-laser-lights-for-60-days/article71773352.ece",
       "date": "Fri, 04 Dec 2026 03:42:05 +0530"
-    },
-    {
-      "title": "Free bus services, autorickshaw parking facilities in Mumbai for Mahaparinirvan Divas",
-      "link": "https://www.thehindu.com/news/cities/mumbai/free-bus-services-autorickshaw-parking-facilities-in-mumbai-for-mahaparinirvan-divas/article71772054.ece",
-      "date": "Thu, 03 Dec 2026 20:22:50 +0530"
     }
   ]
 }
