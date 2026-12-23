@@ -2,9 +2,24 @@
   "source": "bangalore",
   "items": [
     {
+      "title": "The Bengaluru app where nothing is for sale",
+      "link": "https://www.thehindu.com/sci-tech/technology/passiton-bengaluru-app-where-nothing-is-for-sale/article71844054.ece",
+      "date": "Wed, 23 Dec 2026 07:31:42 +0530"
+    },
+    {
+      "title": "Drought casts a long shadow on Karnataka’s energy sector in 2026",
+      "link": "https://www.thehindu.com/news/national/karnataka//article71845134.ece",
+      "date": "Wed, 23 Dec 2026 06:39:23 +0530"
+    },
+    {
       "title": "Bengaluru apartment complex manager held for stealing from flats in the same complex",
       "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-apartment-complex-manager-held-for-stealing-from-flats-in-the-same-complex/article71845100.ece",
       "date": "Tue, 22 Dec 2026 20:14:35 +0530"
+    },
+    {
+      "title": "Human-animal conflict will now be treated as natural disaster, says Karnataka Chief Minister D.K. Shivakumar ",
+      "link": "https://www.thehindu.com/news/national/karnataka/human-animal-conflict-will-now-be-treated-as-natural-disaster-says-karnataka-chief-minister-dk-shivakumar/article71845124.ece",
+      "date": "Tue, 22 Dec 2026 20:11:36 +0530"
     },
     {
       "title": "Bengaluru: Rowdy-sheeter, brother allegedly target students in illegal loan lending racket",
@@ -25,21 +40,6 @@
       "title": "Bengaluru to host International Women’s Midlife Health Conference with focus on Karnataka’s women health policy ",
       "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-to-host-international-womens-midlife-health-conference-with-focus-on-karnataka-womens-health-policy/article71844278.ece",
       "date": "Tue, 22 Dec 2026 19:45:21 +0530"
-    },
-    {
-      "title": "IIT graduate held in Bengaluru for growing ‘magic mushrooms’",
-      "link": "https://www.thehindu.com/news/cities/bangalore/iit-graduate-held-in-bengaluru-for-growing-magic-mushrooms/article71844702.ece",
-      "date": "Tue, 22 Dec 2026 19:06:35 +0530"
-    },
-    {
-      "title": "Bengaluru police bust illegal deer antler trade, seize 27 antlers",
-      "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-police-bust-illegal-deer-antler-trade-seize-27-antlers/article71844944.ece",
-      "date": "Tue, 22 Dec 2026 18:56:09 +0530"
-    },
-    {
-      "title": "Study to predict fog conditions at Bengaluru airport accurate, but not practical to implement: BIAL",
-      "link": "https://www.thehindu.com/news/cities/bangalore/study-to-predict-fog-conditions-at-bengaluru-airport-accurate-but-not-practical-to-implement-bial/article71827857.ece",
-      "date": "Tue, 22 Dec 2026 12:45:56 +0530"
     }
   ]
 }
